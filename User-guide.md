@@ -33,7 +33,7 @@ Example for the project my-plugin/stable, with my-plugin chosen as its project n
 
    Choose Save Changes to apply the draft to future downloads on this website. The preview alone does not activate edits. If another naming plugin is detected, check Which plugin names the files? and deliberately select whose rules should apply.
 
-   ![Save the chosen rules](https://raw.githubusercontent.com/deckerweb/gp-project-export-name/master/docs/screenshots/overview-en.png)
+   ![Save the chosen rules](https://raw.githubusercontent.com/deckerweb/gp-project-export-name/master/docs/screenshots/save-en.png)
 
 5. **Export as usual in GlotPress**
 

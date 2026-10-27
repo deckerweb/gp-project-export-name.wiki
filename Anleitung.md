@@ -33,7 +33,7 @@ Beispiel für das Projekt my-plugin/stable mit my-plugin als festgelegtem Namen 
 
    Änderungen speichern übernimmt den Entwurf für künftige Downloads dieser Website. Die Vorschau allein aktiviert keine Änderungen. Wird ein weiteres Namensplugin erkannt, unter Welches Plugin bestimmt die Dateinamen? bewusst auswählen, welche Regeln gelten sollen.
 
-   ![Die gewählten Regeln speichern](https://raw.githubusercontent.com/deckerweb/gp-project-export-name/master/docs/screenshots/overview-de.png)
+   ![Die gewählten Regeln speichern](https://raw.githubusercontent.com/deckerweb/gp-project-export-name/master/docs/screenshots/save-de.png)
 
 5. **Wie gewohnt in GlotPress exportieren**
 
