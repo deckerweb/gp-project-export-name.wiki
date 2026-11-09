@@ -4,7 +4,7 @@
 
 GlotPress-Übersetzungen mit Dateinamen herunterladen, die sich leichter zuordnen und für ihren Einsatz vorbereiten lassen. Einen Projektnamen wählen, die exportierte Sprache beibehalten und Du-, Sie- oder andere Übersetzungssätze unterscheiden. Die Übersetzung selbst bleibt unverändert.
 
-Version 2.0.0 · WordPress ab 6.4 · PHP ab 8.1 · GlotPress ab 4.0 mit einer anderen Permalink-Struktur als Einfach für die Exportfunktionen.
+Version 2.0.1 · WordPress ab 6.4 · PHP ab 8.1 · GlotPress ab 4.0 mit einer anderen Permalink-Struktur als Einfach für die Exportfunktionen.
 
 Das Plugin aktivieren und Einstellungen → GP Project Export Name öffnen. GlotPress muss aktiv sein; unter Einstellungen → Permalinks ist eine andere Struktur als Einfach erforderlich. Die Kurzanleitung auf der Einstellungsseite ist auch erreichbar, bevor GlotPress einsatzbereit ist. Zum Einstieg genügen ihre fünf Schritte; die zusätzlichen Felder können unverändert bleiben.
 
